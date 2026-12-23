@@ -1,6 +1,6 @@
 // Sitedeki bütün metinler burada. Bir şeyi değiştirmek için bileşenlere dokunman gerekmez.
 
-export const EMAIL = 'efeyokdev@duck.com'
+export const EMAIL = 'touch@efeyok.dev'
 
 export const CERTIFICATE_URL = 'https://siberkonsey.com/dogrula/SK-CERT-CMR0SOCM-CMSZ'
 
